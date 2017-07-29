@@ -1,6 +1,6 @@
 Jeśli z jakiegoś powodu przycisk na stronie KAD nie działa, wykonaj instalację według poniższych instrukcji.
 
-1. Wejdź w ustawienia wtyczki ![](https://raw.githubusercontent.com/gorhill/uBlock/master/platform/chromium/img/browsericons/icon19.png)uBlock Origin - kliknij na jego ikonę (zwykle jest obok paska adresu), a następnie zębatkę w lewym górnym rogu okienka.
+1. Wejdź w ustawienia wtyczki ![](https://raw.githubusercontent.com/gorhill/uBlock/master/platform/chromium/img/browsericons/icon19.png)uBlock Origin - najpierw kliknij na jego ikonę (zwykle jest obok paska adresu), a następnie trzy zębatki pod dużym przyciskiem power.
 
 2. Otwórz zakładkę "Zewnętrzne filtry".
 
