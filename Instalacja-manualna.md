@@ -8,7 +8,7 @@
 
 W przypadku posiadania uBlocka Origin w starszej wersji niż 1.14.23b0+, wklej również do pola tekstowego:
 
- `https://raw.githubusercontent.com/PolishFiltersTeam/PolishAnnoyanceFilters/master/PPB.txt`
+ `https://raw.githubusercontent.com/PolishFiltersTeam/PolishAnnoyanceFilters/master/PPB_uBlock_AdGuard.txt`
 
 4. Kliknij "Zastosuj zmiany" w prawym górnym rogu.
 
