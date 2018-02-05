@@ -1,1 +1,1 @@
-Welcome to the PopupBlocker wiki!
+Witaj na wiki Polskich filtrów elementów irytujących!
