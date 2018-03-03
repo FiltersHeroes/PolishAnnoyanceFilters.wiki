@@ -1,1 +1,1 @@
-Witaj na wiki Polskich filtrów elementów irytujących!
+Witaj na wiki Polskich Filtrów Elementów Irytujących!
