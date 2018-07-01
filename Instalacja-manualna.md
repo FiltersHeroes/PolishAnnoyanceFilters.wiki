@@ -1,4 +1,4 @@
-1. Wejdź w ustawienia wtyczki ![](https://raw.githubusercontent.com/gorhill/uBlock/master/platform/chromium/img/browsericons/icon19.png)uBlock Origin - aby to zrobić kliknij prawym u myszy na ikonę uBlock Origin (zwykle znajduje się po prawej stronie od paska adresu), a następnie kliknij "Opcje".
+1. Wejdź w ustawienia rozszerzenia ![](https://raw.githubusercontent.com/gorhill/uBlock/master/platform/chromium/img/browsericons/icon19.png)uBlock Origin - aby to zrobić kliknij lewym przyciskiem myszy na jego ikonę (zwykle znajduje się po prawej stronie od paska adresu), a następnie kliknij na trzy zębatki pod dużym przyciskiem power.
 
 2. Otwórz zakładkę "Zewnętrzne filtry".
 
