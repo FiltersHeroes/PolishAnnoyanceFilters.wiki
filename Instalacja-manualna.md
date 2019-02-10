@@ -1,4 +1,5 @@
-1. Wejdź w ustawienia rozszerzenia ![](https://raw.githubusercontent.com/gorhill/uBlock/master/platform/chromium/img/browsericons/icon19.png)uBlock Origin - aby to zrobić kliknij lewym przyciskiem myszy na jego ikonę (zwykle znajduje się po prawej stronie od paska adresu), a następnie kliknij na trzy zębatki pod dużym przyciskiem power.
+1. Wejdź w ustawienia rozszerzenia ![](https://github.com/gorhill/uBlock/raw/master/src/img/icon_16.png) uBlock Origin 
+    - aby to zrobić kliknij lewym przyciskiem myszy na jego ikonę (zwykle znajduje się po prawej stronie od paska adresu), a następnie kliknij na trzy zębatki pod dużym przyciskiem power.
 
 2. Otwórz zakładkę "Zewnętrzne filtry".
 
