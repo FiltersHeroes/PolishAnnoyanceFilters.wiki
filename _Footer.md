@@ -1,1 +1,1 @@
-© 2019 Polish Filters Team
+© 2020 Polish Filters Team
