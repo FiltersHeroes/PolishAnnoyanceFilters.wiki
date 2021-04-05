@@ -5,9 +5,9 @@
 
 2. Otwórz zakładkę “Zewnętrzne filtry”.
 
-3. Zaznacz opcję “Importuj” znajdującą się na samym dole strony
+3. Zaznacz opcję “Importuj” znajdującą się na samym dole strony.
 
-4. W poniższe pole tekstowe wklej podany link
+4. W poniższe pole tekstowe wklej podany link:
 
    <pre><code><a href="https://raw.githubusercontent.com/PolishFiltersTeam/PolishAnnoyanceFilters/master/PPB.txt" rel="nofollow">https://raw.githubusercontent.com/PolishFiltersTeam/PolishAnnoyanceFilters/master/PPB.txt</a></code></pre>
 
@@ -17,6 +17,6 @@
    
 
 
-5. Kliknij przycisk “Zastosuj zmiany” znajdujący się w prawym górnym rogu strony.
+5. Kliknij przycisk “Zastosuj zmiany” znajdujący się w lewym lub prawym górnym rogu ustawień uBlock Origin.
 
 Gotowe.
