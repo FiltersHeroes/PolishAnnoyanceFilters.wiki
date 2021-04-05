@@ -7,7 +7,7 @@ Niestety nie zawsze w uBlock Origin jest do stworzenia filtr, który zatrzyma au
 
 Są co prawda zarówno w Firefoksie, jak i Chrome ustawienia, które pozwalają pozbyć się tego problemu, ale nie są zbyt skuteczne, nie działają wszędzie i czasami potrafią w ogóle zepsuć odtwarzanie filmików.
 
-Jednakże na szczęście są od tego osobne rozszerzenia.
+Jednakże na szczęście są od tego osobne rozszerzenia:
 * W przypadku Firefoksa było [FlashStopper](https://addons.mozilla.org/pl/firefox/addon/flashstopper/) (nie sugerujcie się nazwą, gdyż działało one również w przypadku HTML5), z dodatków w oficjalnym sklepie zostały [Disable AutoPlay - "Click to play"](https://addons.mozilla.org/pl/firefox/addon/disableautoplay/) i [Disable HTML5 Autoplay](https://addons.mozilla.org/pl/firefox/addon/disable-autoplay/),
 * W przypadku Chrome/Chromium/Vivaldiego/Edge jest [AutoplayStopper](https://chrome.google.com/webstore/detail/autoplaystopper/ejddcgojdblidajhngkogefpkknnebdh). Natomiast fani Opery będą musieli skorzystać z niezawodnego rozszerzenia [Install Chrome Extensions](https://addons.opera.com/pl/extensions/details/install-chrome-extensions/) lub [Extension source viewer](https://addons.opera.com/pl/extensions/details/extension-source-viewer/), by za pomocą jednego z tych rozszerzeń zainstalować [AutoplayStopper](https://chrome.google.com/webstore/detail/autoplaystopper/ejddcgojdblidajhngkogefpkknnebdh) z _Chrome Web Store_.
 
