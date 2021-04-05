@@ -5,7 +5,7 @@ Niestety nie zawsze w uBlock Origin jest do stworzenia filtr, który zatrzymała
 > * [AdguardTeam/Scriptlets/.../#json-prune](https://github.com/AdguardTeam/Scriptlets/blob/master/wiki/about-scriptlets.md#json-prune), [gorhill/uBlock/wiki/Resources-Library#json-prunejs-](https://github.com/gorhill/uBlock/wiki/Resources-Library#json-prunejs-)
 > * https://help.eyeo.com/adblockplus/snippet-filters-tutorial
 
-Są co prawda zarówno w Firefoksie, jak i Chrome, ustawienia, które pozwalają pozbyć się tego problemu, ale nie są zbyt skuteczne, nie działają wszędzie i czasami potrafią w ogóle zepsuć odtwarzanie filmików.
+Są co prawda zarówno w Firefoksie, jak i Chrome ustawienia, które pozwalają pozbyć się tego problemu, ale nie są zbyt skuteczne, nie działają wszędzie i czasami potrafią w ogóle zepsuć odtwarzanie filmików.
 
 Jednakże na szczęście są od tego osobne rozszerzenia. W przypadku Firefoksa było [FlashStopper](https://addons.mozilla.org/pl/firefox/addon/flashstopper/) (nie sugerujcie się nazwą, gdyż działo one również w przypadku HTML5), a w przypadku Chrome/Chromium/Vivaldiego/Edge jest [AutoplayStopper](https://chrome.google.com/webstore/detail/autoplaystopper/ejddcgojdblidajhngkogefpkknnebdh). Natomiast fani Opery będą musieli skorzystać z niezawodnego rozszerzenia [Install Chrome Extensions](https://addons.opera.com/pl/extensions/details/install-chrome-extensions/) lub [Extension source viewer](https://addons.opera.com/pl/extensions/details/extension-source-viewer/), by za pomocą jednego z tych rozszerzeń zainstalować [AutoplayStopper](https://chrome.google.com/webstore/detail/autoplaystopper/ejddcgojdblidajhngkogefpkknnebdh) z _Chrome Web Store_.
 
