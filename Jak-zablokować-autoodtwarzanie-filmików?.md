@@ -5,7 +5,7 @@ Niestety nie zawsze w uBlock Origin jest do stworzenia filtr, który zatrzyma au
 > * [AdguardTeam/Scriptlets/.../#json-prune](https://github.com/AdguardTeam/Scriptlets/blob/master/wiki/about-scriptlets.md#json-prune), [gorhill/uBlock/wiki/Resources-Library#json-prunejs-](https://github.com/gorhill/uBlock/wiki/Resources-Library#json-prunejs-)
 > * https://help.eyeo.com/adblockplus/snippet-filters-tutorial
 
-Są co prawda zarówno w Firefoksie, jak i Chrome ustawienia, które pozwalają pozbyć się tego problemu, ale nie są zbyt skuteczne, nie działają wszędzie i czasami potrafią w ogóle zepsuć odtwarzanie filmików.
+Są co prawda zarówno w Firefoksie, jak i Chromium ustawienia, które pozwalają pozbyć się tego problemu, ale nie są zbyt skuteczne, nie działają wszędzie i czasami potrafią w ogóle zepsuć odtwarzanie filmików.
 
 Jednakże na szczęście są od tego osobne rozszerzenia:
 * W przypadku Firefoksa było [FlashStopper](https://addons.mozilla.org/pl/firefox/addon/flashstopper/) (nie sugerujcie się nazwą, gdyż działało one również w przypadku HTML5), z dodatków w oficjalnym sklepie zostały [Disable AutoPlay - "Click to play"](https://addons.mozilla.org/pl/firefox/addon/disableautoplay/) i [Disable HTML5 Autoplay](https://addons.mozilla.org/pl/firefox/addon/disable-autoplay/),
