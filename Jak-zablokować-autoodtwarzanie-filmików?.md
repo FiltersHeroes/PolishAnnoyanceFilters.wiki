@@ -1,18 +1,26 @@
 Niestety nie zawsze w uBlock Origin jest do stworzenia filtr, który zatrzyma automatycznie odtwarzające się filmiki (ani tym bardziej AdBlock/ABP - możliwości użycia spinnetów są tam ograniczone). Zazwyczaj kod odtwarzacza wymaga analizy czy da radę zatrzymać autoodtwarzanie np. skryptlet `set-constant`, `remove-attr` lub `json-prune`.
 
 > * [AdguardTeam/Scriptlets/.../#set-constant](https://github.com/AdguardTeam/Scriptlets/blob/master/wiki/about-scriptlets.md#set-constant), [gorhill/uBlock/wiki/Resources-Library#setjs-](https://github.com/gorhill/uBlock/wiki/Resources-Library#setjs-)
+>
 > * [AdguardTeam/Scriptlets/.../#remove-attr](https://github.com/AdguardTeam/Scriptlets/blob/master/wiki/about-scriptlets.md#remove-attr), [gorhill/uBlock/wiki/Resources-Library#rajs-](https://github.com/gorhill/uBlock/wiki/Resources-Library#rajs-)
+>
 > * [AdguardTeam/Scriptlets/.../#json-prune](https://github.com/AdguardTeam/Scriptlets/blob/master/wiki/about-scriptlets.md#json-prune), [gorhill/uBlock/wiki/Resources-Library#json-prunejs-](https://github.com/gorhill/uBlock/wiki/Resources-Library#json-prunejs-)
+>
 > * https://help.eyeo.com/adblockplus/snippet-filters-tutorial
 
 Są co prawda zarówno w Firefoksie, jak i Chromium ustawienia, które pozwalają pozbyć się tego problemu, ale nie są zbyt skuteczne, nie działają wszędzie i czasami potrafią w ogóle zepsuć odtwarzanie filmików.
 
 Jednakże na szczęście są od tego osobne rozszerzenia:
 * W przypadku Firefoksa:
-   - Było [FlashStopper](https://addons.mozilla.org/pl/firefox/addon/flashstopper/) (nie sugerujcie się nazwą, gdyż działało one również w przypadku HTML5), 
-  - Z dodatków w oficjalnym sklepie zostały [Disable AutoPlay - "Click to play"](https://addons.mozilla.org/pl/firefox/addon/disableautoplay/) i [Disable HTML5 Autoplay](https://addons.mozilla.org/pl/firefox/addon/disable-autoplay/) (oba dawno nieaktualizowane), 
+
+   - Było [FlashStopper](https://addons.mozilla.org/pl/firefox/addon/flashstopper/) (nie sugerujcie się nazwą, gdyż działało one również w przypadku HTML5).
+
+  - Z dodatków w oficjalnym sklepie zostały [Disable AutoPlay - "Click to play"](https://addons.mozilla.org/pl/firefox/addon/disableautoplay/) i [Disable HTML5 Autoplay](https://addons.mozilla.org/pl/firefox/addon/disable-autoplay/) (oba dawno nieaktualizowane).
+
   - Niektórzy próbują portować AutoPlayStopper wydawany dla Chromium.
-* W przypadku Chrome/Chromium, Vivaldiego, Edge, Opery, Brave jest [AutoplayStopper](https://chrome.google.com/webstore/detail/autoplaystopper/ejddcgojdblidajhngkogefpkknnebdh). 
-   - Fani starszej Opery na Chromium/Blink (nie :Presto) będą musieli skorzystać z niezawodnego rozszerzenia [Install Chrome Extensions](https://addons.opera.com/pl/extensions/details/install-chrome-extensions/) lub [Extension source viewer](https://addons.opera.com/pl/extensions/details/extension-source-viewer/), by za pomocą jednego z tych rozszerzeń zainstalować [AutoplayStopper](https://chrome.google.com/webstore/detail/autoplaystopper/ejddcgojdblidajhngkogefpkknnebdh) z _Chrome Web Store_ - nowsza zniosła restrykcję instalacji tą metodą.
+
+* W przypadku Chrome/Chromium, Vivaldiego, Edge, Opery, Brave jest [AutoplayStopper](https://chrome.google.com/webstore/detail/autoplaystopper/ejddcgojdblidajhngkogefpkknnebdh).
+
+  - Fani starszej Opery na Chromium/Blink (nie :Presto) będą musieli skorzystać z niezawodnego rozszerzenia [Install Chrome Extensions](https://addons.opera.com/pl/extensions/details/install-chrome-extensions/) lub [Extension source viewer](https://addons.opera.com/pl/extensions/details/extension-source-viewer/), by za pomocą jednego z tych rozszerzeń zainstalować [AutoplayStopper](https://chrome.google.com/webstore/detail/autoplaystopper/ejddcgojdblidajhngkogefpkknnebdh) z _Chrome Web Store_ - nowsza zniosła restrykcję instalacji tą metodą.
 
 Natomiast jeżeli macie AdGuarda, to również możecie skorzystać z tych rozszerzeń lub zgłosić sprawę na https://github.com/AdguardTeam/AdguardFilters/issues lub formularzem https://agrd.io/report - wtedy ekipa AdGuard rozważy czy naprawiać problem z autoodtwarzaniem i czy da się bez szkody dla witryny.
