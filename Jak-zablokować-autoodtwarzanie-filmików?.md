@@ -15,7 +15,7 @@ Jednakże na szczęście są od tego osobne rozszerzenia:
 
    - Było [FlashStopper](https://addons.mozilla.org/pl/firefox/addon/flashstopper/) (nie sugerujcie się nazwą, gdyż działało one również w przypadku HTML5).
 
-  - Z dodatków w oficjalnym sklepie zostały [Disable AutoPlay - "Click to play"](https://addons.mozilla.org/pl/firefox/addon/disableautoplay/) i [Disable HTML5 Autoplay](https://addons.mozilla.org/pl/firefox/addon/disable-autoplay/) (oba dawno nieaktualizowane).
+  - Z dodatków w oficjalnym sklepie zostały [Disable AutoPlay - "Click to play"](https://addons.mozilla.org/pl/firefox/addon/disableautoplay/) i [Disable HTML5 Autoplay](https://addons.mozilla.org/pl/firefox/addon/disable-autoplay/) (oba dawno nieaktualizowane - zalecane używać rozwijany dodatek by nie wpływał negatywnie na wydajność strony/Firefoksa).
 
   - Niektórzy próbują portować AutoPlayStopper wydawany dla Chromium.
 
