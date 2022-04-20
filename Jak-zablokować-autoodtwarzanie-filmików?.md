@@ -29,4 +29,4 @@ Natomiast jeżeli macie AdGuarda, to również możecie skorzystać z tych rozsz
 
 [1]: wydanie **76.0.4009.0** https://blogs.opera.com/desktop/changelog-for-76/ 
 
-[2]: breaking news https://techdows.com/2020/12/opera-gets-native-chrome-web-store-extensions-installation-support.html
+[2]: breaking news https://techdows.com/2020/12/opera-gets-native-chrome-web-store-extensions-installation-support.html (https://blogs.opera.com/desktop/changelog-for-74/)
