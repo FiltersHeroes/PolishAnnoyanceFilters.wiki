@@ -19,8 +19,12 @@ Jednakże na szczęście są od tego osobne rozszerzenia:
 
   - Niektórzy próbują portować AutoPlayStopper wydawany dla Chromium.
 
-* W przypadku Chrome/Chromium, Vivaldiego, Edge, Opery, Brave jest [AutoplayStopper](https://chrome.google.com/webstore/detail/autoplaystopper/ejddcgojdblidajhngkogefpkknnebdh).
+* W przypadku Chrome/Chromium, Vivaldiego, Edge, Opery 76+<sup>[1]</sup>, Brave jest [AutoplayStopper](https://chrome.google.com/webstore/detail/autoplaystopper/ejddcgojdblidajhngkogefpkknnebdh).
 
-  - Fani starszej Opery na Chromium/Blink (nie :Presto) będą musieli skorzystać z niezawodnego rozszerzenia [Install Chrome Extensions](https://addons.opera.com/pl/extensions/details/install-chrome-extensions/) lub [Extension source viewer](https://addons.opera.com/pl/extensions/details/extension-source-viewer/), by za pomocą jednego z tych rozszerzeń zainstalować [AutoplayStopper](https://chrome.google.com/webstore/detail/autoplaystopper/ejddcgojdblidajhngkogefpkknnebdh) z _Chrome Web Store_ - nowsza zniosła restrykcję instalacji tą metodą.
+  - Fani starszej Opery 14 – 76.0.3995.0 na Chromium/Blink (nie Presto) będą musieli skorzystać z rozszerzenia [Install Chrome Extensions](https://addons.opera.com/pl/extensions/details/install-chrome-extensions/) lub [Extension source viewer](https://addons.opera.com/pl/extensions/details/extension-source-viewer/), by za pomocą jednego z tych rozszerzeń zainstalować [AutoplayStopper](https://chrome.google.com/webstore/detail/autoplaystopper/ejddcgojdblidajhngkogefpkknnebdh) z _Chrome Web Store_ - nowsza zniosła restrykcję instalacji tą metodą.
 
 Natomiast jeżeli macie AdGuarda, to również możecie skorzystać z tych rozszerzeń lub zgłosić sprawę na https://github.com/AdguardTeam/AdguardFilters/issues lub formularzem https://agrd.io/report - wtedy ekipa AdGuard rozważy czy naprawiać problem z autoodtwarzaniem i czy da się bez szkody dla witryny.
+
+---
+
+[1]: **76.0.4009.0** https://blogs.opera.com/desktop/changelog-for-76/
