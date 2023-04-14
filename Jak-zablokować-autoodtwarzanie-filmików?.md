@@ -6,7 +6,7 @@ Niestety nie zawsze w uBlock Origin jest do stworzenia filtr, który zatrzyma au
 >
 > * [AdguardTeam/Scriptlets/.../#json-prune](https://github.com/AdguardTeam/Scriptlets/blob/master/wiki/about-scriptlets.md#json-prune), [gorhill/uBlock/wiki/Resources-Library#json-prunejs-](https://github.com/gorhill/uBlock/wiki/Resources-Library#json-prunejs-)
 >
-> * https://help.eyeo.com/adblockplus/snippet-filters-tutorial
+> * [https://help.adblockplus.org/hc/en-us/articles/1500002338501](https://help.adblockplus.org/hc/en-us/articles/1500002338501 "dawne: https://help.eyeo.com/adblockplus/snippet-filters-tutorial")
 
 Są co prawda zarówno w Firefoksie, jak i Chromium ustawienia, które pozwalają pozbyć się tego problemu, ale nie są zbyt skuteczne, nie działają wszędzie i czasami potrafią w ogóle zepsuć odtwarzanie filmików.
 
