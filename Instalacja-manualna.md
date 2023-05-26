@@ -1,11 +1,11 @@
 # ![](https://github.com/gorhill/uBlock/raw/master/src/img/icon_32.png) uBlock Origin:
 
 1. Wejdź w ustawienia rozszerzenia ![](https://github.com/gorhill/uBlock/raw/master/src/img/icon_16.png) uBlock Origin 
-    - aby to zrobić kliknij lewym przyciskiem myszy na jego ikonę (zwykle znajduje się po prawej stronie od paska adresu), a następnie kliknij na trzy zębatki pod dużym przyciskiem power.
+    - aby to zrobić kliknij lewym przyciskiem myszy na jego ikonę (zwykle znajduje się po prawej stronie od paska adresu), a następnie kliknij przycisk trzech zębatek pod dużym przyciskiem zasilania (power).
 
-2. Otwórz zakładkę “Zewnętrzne filtry”.
+2. Otwórz zakładkę “Listy filtrów”.
 
-3. Zaznacz opcję “Importuj” znajdującą się na samym dole strony.
+3. Zaznacz/rozwiń opcję “Importuj” znajdującą się na samym dole strony.
 
 4. W poniższe pole tekstowe wklej podany link:
 
