@@ -15,18 +15,23 @@ Jednakże na szczęście są od tego osobne rozszerzenia:
 
    - Było [FlashStopper](https://addons.mozilla.org/pl/firefox/addon/flashstopper/) (nie sugerujcie się nazwą, gdyż działało one również w przypadku HTML5).
 
-  - Z dodatków w oficjalnym sklepie zostały [Disable AutoPlay - "Click to play"](https://addons.mozilla.org/pl/firefox/addon/disableautoplay/) i [Disable HTML5 Autoplay](https://addons.mozilla.org/pl/firefox/addon/disable-autoplay/) (oba dawno nieaktualizowane - zalecane używać rozwijany dodatek by nie wpływał negatywnie na wydajność strony/Firefoksa).
+  - Z dodatków w oficjalnym sklepie zostały [Disable AutoPlay - "Click to play"](https://addons.mozilla.org/pl/firefox/addon/disableautoplay/) i [Disable HTML5 Autoplay](https://addons.mozilla.org/pl/firefox/addon/disable-autoplay/) (oba dawno nieaktualizowane, należy zignorować wersje "`resigned1`", gdyż to nie autorzy dodatków je wydali na przełomie kwietnia 2024 a Moz://a<sup>[1]</sup><sup>[4]</sup> - zalecane używać rozwijany dodatek by nie wpływał negatywnie na wydajność strony/Firefoksa).
 
   - Niektórzy próbują portować AutoPlayStopper wydawany dla Chromium np. Halt VideoAutoplay z 2019.
 
-* W przypadku Chrome i Chromium (np. Vivaldiego, Edge, Opery 76+<sup>[1]</sup>, Brave) jest [AutoplayStopper](https://chrome.google.com/webstore/detail/autoplaystopper/ejddcgojdblidajhngkogefpkknnebdh).
+* W przypadku Chrome i Chromium (np. Vivaldiego, Edge, Opery 76+<sup>[2]</sup>, Brave) jest [AutoplayStopper](https://chrome.google.com/webstore/detail/autoplaystopper/ejddcgojdblidajhngkogefpkknnebdh).
 
-  - Fani starszej Opery 14 – 76.0.3995.0<sup>[2]</sup> na Chromium/Blink (nie Presto) będą musieli skorzystać z rozszerzenia [Extension source viewer](https://addons.opera.com/pl/extensions/details/extension-source-viewer/), by zainstalować [AutoplayStopper](https://chrome.google.com/webstore/detail/autoplaystopper/ejddcgojdblidajhngkogefpkknnebdh) z _Chrome Web Store_, muszą też niestety ręcznie sprawdzać czy jest aktualizacja dodatku (CRX Viewer nie zapewnia automatycznej aktualizacji) - nowsza Opera (76+) zniosła restrykcję instalacji taką metodą.
+  - Fani starszej Opery 14 – 76.0.3995.0<sup>[3]</sup> na Chromium/Blink (nie Presto) będą musieli skorzystać z rozszerzenia [Extension source viewer](https://addons.opera.com/pl/extensions/details/extension-source-viewer/), by zainstalować [AutoplayStopper](https://chrome.google.com/webstore/detail/autoplaystopper/ejddcgojdblidajhngkogefpkknnebdh) z _Chrome Web Store_, muszą też niestety ręcznie sprawdzać czy jest aktualizacja dodatku (CRX Viewer nie zapewnia automatycznej aktualizacji) - nowsza Opera (76+) zniosła restrykcję instalacji taką metodą.
 
 Natomiast jeżeli macie AdGuarda, to również możecie skorzystać z tych rozszerzeń lub zgłosić sprawę na https://github.com/AdguardTeam/AdguardFilters/issues lub formularzem https://agrd.io/report - wtedy ekipa AdGuard rozważy czy naprawiać problem z autoodtwarzaniem i czy da się bez szkody dla witryny.
 
 ---
 
-[1]: wydanie **76.0.4009.0** https://blogs.opera.com/desktop/changelog-for-76/ 
+[1]: Mozilla namieszała w datach starych dodatków https://discourse.mozilla.org/t/the-resigning-of-old-add-ons/129810
 
-[2]: breaking news https://techdows.com/2020/12/opera-gets-native-chrome-web-store-extensions-installation-support.html (https://blogs.opera.com/desktop/changelog-for-74/)
+[2]: wydanie **76.0.4009.0** https://blogs.opera.com/desktop/changelog-for-76/ 
+
+[3]: breaking news https://techdows.com/2020/12/opera-gets-native-chrome-web-store-extensions-installation-support.html (https://blogs.opera.com/desktop/changelog-for-74/)
+
+[4]: Powiadomienie e-mail od Moz://i o starych dodatkach https://www.camp-firefox.de/forum/thema/137809-hinweis-upgrade-add-on-signaturen-f%C3%BCr-firefox-127/
+
