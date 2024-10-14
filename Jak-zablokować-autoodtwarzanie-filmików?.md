@@ -2,6 +2,8 @@ Niestety nie zawsze w uBlock Origin jest do stworzenia filtr, który zatrzyma au
 
 Z nowym stabilnym uBlock Origin 1.60.2+ będzie można próbować blokady multimediów ustawionej na około 931 MiB (1000000 KiB): https://github.com/gorhill/uBlock/wiki/Per-site-switches#no-autoplay
 
+Przykłady jak tworzyć i działają skryptlety:
+
 > * [AdguardTeam/Scriptlets/.../#set-constant](https://github.com/AdguardTeam/Scriptlets/blob/master/wiki/about-scriptlets.md#set-constant), [gorhill/uBlock/wiki/Resources-Library#setjs-](https://github.com/gorhill/uBlock/wiki/Resources-Library#setjs-)
 >
 > * [AdguardTeam/Scriptlets/.../#remove-attr](https://github.com/AdguardTeam/Scriptlets/blob/master/wiki/about-scriptlets.md#remove-attr), [gorhill/uBlock/wiki/Resources-Library#rajs-](https://github.com/gorhill/uBlock/wiki/Resources-Library#rajs-)
