@@ -1,6 +1,6 @@
 Niestety nie zawsze w uBlock Origin jest do stworzenia filtr, który zatrzyma automatycznie odtwarzające się filmiki (ani tym bardziej AdBlock/ABP - możliwości użycia spinnetów są tam ograniczone). Zazwyczaj kod odtwarzacza wymaga analizy czy da radę zatrzymać autoodtwarzanie np. skryptlet `set-constant`, `abort-on-property-read`, `remove-attr` lub `json-prune`. 
 
-Z nowym stabilnym uBlock Origin 1.60.2+ będzie można próbować blokady multimediów ustawionej na około 931 MiB (1000000 KiB): https://github.com/gorhill/uBlock/wiki/Per-site-switches#no-autoplay
+Z nowym stabilnym uBlock Origin 1.61.0+ będzie można próbować blokady multimediów ustawionej na około 931 MiB (1000000 KiB): https://github.com/gorhill/uBlock/wiki/Per-site-switches#no-autoplay (możliwy efekt uboczny ze słyszeniem do 2 sekund początku nagrania, gdy problemu nie wyeliminowano).
 
 Przykłady jak tworzyć i działają skryptlety:
 
