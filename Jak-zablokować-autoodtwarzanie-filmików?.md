@@ -31,11 +31,24 @@ Natomiast jeżeli macie AdGuarda, to również możecie skorzystać z tych rozsz
 
 ---
 
-[1]: Mozilla namieszała w datach starych dodatków https://discourse.mozilla.org/t/the-resigning-of-old-add-ons/129810
+<div id="info-1">
+
+[1]: Moz://a namieszała w datach starych dodatków https://discourse.mozilla.org/t/the-resigning-of-old-add-ons/129810
+
+</div>
+<div id="info-2">
 
 [2]: wydanie **76.0.4009.0** https://blogs.opera.com/desktop/changelog-for-76/ 
 
+</div>
+<div id="info-3">
+
 [3]: breaking news https://techdows.com/2020/12/opera-gets-native-chrome-web-store-extensions-installation-support.html (https://blogs.opera.com/desktop/changelog-for-74/)
 
+</div>
+<div id="info-4">
+
 [4]: Powiadomienie e-mail od Moz://i o starych dodatkach https://www.camp-firefox.de/forum/thema/137809-hinweis-upgrade-add-on-signaturen-f%C3%BCr-firefox-127/
+
+</div>
 
