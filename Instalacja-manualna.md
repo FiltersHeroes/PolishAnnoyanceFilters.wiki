@@ -1,6 +1,6 @@
-# <img src="https://github.com/gorhill/uBlock/raw/master/src/img/icon_64.png" alt="" width="32" height="32"> uBlock Origin
+# ![logo](https://github.com/gorhill/uBlock/raw/master/src/img/icon_32.png) uBlock Origin
 
-1. Wejdź w ustawienia rozszerzenia <img src="https://github.com/gorhill/uBlock/raw/master/src/img/icon_64.png" alt="" width="16" height="16"> uBlock Origin 
+1. Wejdź w ustawienia rozszerzenia ![logo](https://github.com/gorhill/uBlock/raw/master/src/img/icon_16.png) uBlock Origin 
     - aby to zrobić kliknij lewym przyciskiem myszy na jego ikonę (zwykle znajduje się po prawej stronie od paska adresu), a następnie kliknij przycisk trzech zębatek pod dużym przyciskiem zasilania (power).
 
 2. Otwórz zakładkę “Listy filtrów”.
@@ -32,3 +32,16 @@
 5. Kliknij przycisk “Zastosuj zmiany” znajdujący się w lewym lub prawym górnym rogu ustawień uBlock Origin.
 
 Gotowe.
+
+---
+
+# ![logo](https://avatars.githubusercontent.com/u/8361145?s=24) AdGuard
+
+<ul><dl>
+  <dt>Dodatki MV2, Aplikacje"</dt>
+  <dd>W oprogramowaniu AdGuard lista filtrów jest do znalezienia w ustawieniach w sekcji “Filtry” ➡️ “Regionalne”.</dd>
+
+  <dt>Dodatki MV3"</dt>
+  <dd>W przypadku rozszerzenia MV3 dla Chrome (w przyszłości być może też Edge i Opery) nasza lista przestała być importowana z bliżej nieznanego powodu (import działał w becie i padł w któreś stabilnej 5 wersji dodatku), dodatkowo Google postawiło na swoim i AdGuard wycofał się z wspierania zewnętrznych list dla wersji dystrybuowanej przez Chrome Web Store.</dd>
+</dl></ul>
+
