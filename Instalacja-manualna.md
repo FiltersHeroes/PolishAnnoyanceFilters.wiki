@@ -38,10 +38,10 @@ Gotowe.
 # ![logo](https://avatars.githubusercontent.com/u/8361145?s=24) AdGuard
 
 <ul><dl>
-  <dt>Dodatki MV2, Aplikacje"</dt>
+  <dt>Dodatki MV2, Aplikacje</dt>
   <dd>W oprogramowaniu AdGuard lista filtrów jest do znalezienia w ustawieniach w sekcji “Filtry” ➡️ “Regionalne”.</dd>
 
-  <dt>Dodatki MV3"</dt>
+  <dt>Dodatki MV3</dt>
   <dd>W przypadku rozszerzenia MV3 dla Chrome (w przyszłości być może też Edge i Opery) nasza lista przestała być importowana z bliżej nieznanego powodu (import działał w becie i padł w któreś stabilnej 5 wersji dodatku), dodatkowo Google postawiło na swoim i AdGuard wycofał się z wspierania zewnętrznych list dla wersji dystrybuowanej przez Chrome Web Store.</dd>
 </dl></ul>
 
