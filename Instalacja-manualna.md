@@ -29,7 +29,9 @@
    
 
 
-5. Kliknij przycisk “Zastosuj zmiany” znajdujący się w lewym lub prawym górnym rogu ustawień uBlock Origin.
+5. Kliknij przycisk “Zastosuj zmiany” znajdujący się w lewym lub prawym* górnym rogu ustawień uBlock Origin.
+
+   _\* - w starszym uBo przycisk był na prawo i pozostał tam tylko dla alfabetów pisanych od prawej do lewej (np. arabski, perski, hebrajski)_
 
 Gotowe.
 
@@ -42,6 +44,6 @@ Gotowe.
   <dd>W oprogramowaniu AdGuard lista filtrów jest do znalezienia w ustawieniach w sekcji “Filtry” ➡️ “Regionalne”.</dd>
 
   <dt>Dodatki MV3</dt>
-  <dd>W przypadku rozszerzenia MV3 dla Chrome (w przyszłości być może też Edge i Opery) nasza lista przestała być importowana z bliżej nieznanego powodu (import działał w becie i padł w któreś stabilnej 5 wersji dodatku), dodatkowo Google postawiło na swoim i AdGuard wycofał się z wspierania zewnętrznych list dla wersji dystrybuowanej przez Chrome Web Store.</dd>
+  <dd>W przypadku rozszerzenia MV3 dla Chrome (w przyszłości być może też Edge i Opery) wymagana jest najnowsza wersja dodatku, która przywraca import niestandardowych list i odblokowała import dużych projektów (na problem z przekroczeniem limitu używanych reguł MV3 nie możemy za dużo poradzić, gdy ktoś nie może zmienić przeglądarki lub przejść na płatną aplikację AdGuard z licencją wieczystą).</dd>
 </dl></ul>
 
