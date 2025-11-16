@@ -1,6 +1,6 @@
-# ![logo](https://github.com/gorhill/uBlock/raw/master/src/img/icon_32.png) uBlock Origin
+# ![uBO][uBO] uBlock Origin
 
-1. Wejdź w ustawienia rozszerzenia ![logo](https://github.com/gorhill/uBlock/raw/master/src/img/icon_16.png) uBlock Origin 
+1. Wejdź w ustawienia rozszerzenia ![uBO][uBO-16] uBlock Origin 
     - aby to zrobić kliknij lewym przyciskiem myszy na jego ikonę (zwykle znajduje się po prawej stronie od paska adresu), a następnie kliknij przycisk trzech zębatek pod dużym przyciskiem zasilania (power).
 
 2. Otwórz zakładkę “Listy filtrów”.
@@ -39,8 +39,6 @@ Gotowe.
 
 # ![AdGuard][AdGuard] AdGuard
 
-[AdGuard]: https://avatars.githubusercontent.com/u/8361145?s=26
-
 <ul><dl>
   <dt>Dodatki MV2, Aplikacje</dt>
   <dd>W oprogramowaniu AdGuard lista filtrów jest do znalezienia w ustawieniach w sekcji “Filtry” ➡️ “Regionalne”.</dd>
@@ -51,11 +49,9 @@ Gotowe.
 
 ---
 
-#  🛡️![Brave][Brave] Tarcza Brave 
+#  ![Brave][Brave] Tarcza Brave 
 
-[Brave]: https://cdnjs.cloudflare.com/ajax/libs/browser-logos/73.0.0/brave/brave_32x32.png "Brave"
-
-W przypadku tarczy Brave wymagane jest dodanie każdego linków do plików ręcznie:
+W przypadku tarczy Brave wymagane jest dodanie każdego z linków do plików ręcznie:
 
    ```
    https://raw.githubusercontent.com/FiltersHeroes/PolishAnnoyanceFilters/master/PPB.txt
@@ -71,3 +67,8 @@ W przypadku tarczy Brave wymagane jest dodanie każdego linków do plików ręcz
    ```
 
 Ponieważ tracza Brave wydaje się wciąż nie wspierać instrukcji `!#include`.
+
+[uBO]: https://github.com/gorhill/uBlock/raw/master/src/img/icon_32.png
+[uBO-16]: https://github.com/gorhill/uBlock/raw/master/src/img/icon_16.png
+[AdGuard]: https://avatars.githubusercontent.com/u/8361145?s=26
+[Brave]: https://cdnjs.cloudflare.com/ajax/libs/browser-logos/73.0.0/brave/brave_32x32.png "Brave"
