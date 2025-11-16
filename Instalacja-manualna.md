@@ -9,13 +9,13 @@
 
 4. W poniższe pole tekstowe wklej podany link:
 
-    ```adb
+    ```
     https://raw.githubusercontent.com/FiltersHeroes/PolishAnnoyanceFilters/master/PPB.txt
     ```
 
    W przypadku posiadania uBlocka Origin w starszej wersji niż `1.14.25`, wklej również do pola tekstowego:
 
-   ```adb
+   ```
    https://raw.githubusercontent.com/FiltersHeroes/PolishAnnoyanceFilters/master/PAF_supp.txt
    https://raw.githubusercontent.com/FiltersHeroes/PolishAnnoyanceFilters/master/PAF_tagged_internal_links.txt
    https://raw.githubusercontent.com/FiltersHeroes/PolishAnnoyanceFilters/master/PAF_pop-ups_supp.txt
@@ -37,7 +37,9 @@ Gotowe.
 
 ---
 
-# ![logo](https://avatars.githubusercontent.com/u/8361145?s=24) AdGuard
+# ![AdGuard][AdGuard] AdGuard
+
+[AdGuard]: https://avatars.githubusercontent.com/u/8361145?s=26
 
 <ul><dl>
   <dt>Dodatki MV2, Aplikacje</dt>
@@ -47,3 +49,25 @@ Gotowe.
   <dd>W przypadku rozszerzenia MV3 dla Chrome (w przyszłości być może też Edge i Opery) wymagana jest najnowsza wersja dodatku, która przywraca import niestandardowych list i odblokowała import dużych projektów (na problem z przekroczeniem limitu używanych reguł MV3 nie możemy za dużo poradzić, gdy ktoś nie może zmienić przeglądarki lub przejść na płatną aplikację AdGuard z licencją wieczystą).</dd>
 </dl></ul>
 
+---
+
+#  🛡️![Brave][Brave] Tarcza Brave 
+
+[Brave]: https://cdnjs.cloudflare.com/ajax/libs/browser-logos/73.0.0/brave/brave_32x32.png "Brave"
+
+W przypadku tarczy Brave wymagane jest dodanie każdego linków do plików ręcznie:
+
+   ```
+   https://raw.githubusercontent.com/FiltersHeroes/PolishAnnoyanceFilters/master/PPB.txt
+   https://raw.githubusercontent.com/FiltersHeroes/PolishAnnoyanceFilters/master/PAF_supp.txt
+   https://raw.githubusercontent.com/FiltersHeroes/PolishAnnoyanceFilters/master/PAF_tagged_internal_links.txt
+   https://raw.githubusercontent.com/FiltersHeroes/PolishAnnoyanceFilters/master/PAF_pop-ups_supp.txt
+   https://raw.githubusercontent.com/FiltersHeroes/PolishAnnoyanceFilters/master/PAF_push_supp.txt
+   https://raw.githubusercontent.com/FiltersHeroes/PolishAnnoyanceFilters/master/PAF_scrolling_videos_supp.txt
+   https://raw.githubusercontent.com/FiltersHeroes/PolishAnnoyanceFilters/master/PAF_contact_feedback_widgets_supp.txt
+   https://raw.githubusercontent.com/FiltersHeroes/PolishAnnoyanceFilters/master/PAF_backgrounds_self-adv_supp.txt
+   https://raw.githubusercontent.com/FiltersHeroes/PolishAnnoyanceFilters/master/PAF_comeback_titles.txt
+   https://raw.githubusercontent.com/FiltersHeroes/PolishAnnoyanceFilters/master/PAF_other_elements_supp.txt
+   ```
+
+Ponieważ tracza Brave wydaje się wciąż nie wspierać instrukcji `!#include`.
