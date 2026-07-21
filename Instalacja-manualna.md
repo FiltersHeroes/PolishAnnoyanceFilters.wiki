@@ -66,7 +66,7 @@ W przypadku tarczy Brave lub Waterfox wymagane jest dodanie każdego z linków d
    https://raw.githubusercontent.com/FiltersHeroes/PolishAnnoyanceFilters/master/PAF_other_elements_supp.txt
    ```
 
-Ponieważ tracza Brave i Waterfox wciąż nie wspierają instrukcji `!#include`.
+Ponieważ tracza Brave i Waterfox wciąż nie wspierają instrukcji `!#include` (a Waterfox instrukcji np. `!#if !ext_ublock`).
 
 [uBO]: https://github.com/gorhill/uBlock/raw/master/src/img/icon_32.png
 [uBO-16]: https://github.com/gorhill/uBlock/raw/master/src/img/icon_16.png
