@@ -49,9 +49,9 @@ Gotowe.
 
 ---
 
-#  ![Brave][Brave] Tarcza Brave 
+#  Tarcza ![Brave][Brave] Brave lub ![Waterfox][Waterfox] Waterfox
 
-W przypadku tarczy Brave wymagane jest dodanie każdego z linków do plików ręcznie:
+W przypadku tarczy Brave lub Waterfox wymagane jest dodanie każdego z linków do plików ręcznie:
 
    ```
    https://raw.githubusercontent.com/FiltersHeroes/PolishAnnoyanceFilters/master/PPB.txt
@@ -66,9 +66,10 @@ W przypadku tarczy Brave wymagane jest dodanie każdego z linków do plików rę
    https://raw.githubusercontent.com/FiltersHeroes/PolishAnnoyanceFilters/master/PAF_other_elements_supp.txt
    ```
 
-Ponieważ tracza Brave wydaje się wciąż nie wspierać instrukcji `!#include`.
+Ponieważ tracza Brave i Waterfox wciąż nie wspierają instrukcji `!#include`.
 
 [uBO]: https://github.com/gorhill/uBlock/raw/master/src/img/icon_32.png
 [uBO-16]: https://github.com/gorhill/uBlock/raw/master/src/img/icon_16.png
 [AdGuard]: https://avatars.githubusercontent.com/u/8361145?s=26
 [Brave]: https://cdnjs.cloudflare.com/ajax/libs/browser-logos/73.0.0/brave/brave_32x32.png "Brave"
+[Waterfox]: https://raw.githubusercontent.com/BrowserWorks/waterfox/refs/heads/current/waterfox/browser/components/blocker/content/waterfoxShield.svg "Waterfox"
