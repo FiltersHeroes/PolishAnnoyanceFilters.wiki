@@ -1,6 +1,6 @@
 Niestety nie zawsze w uBlock Origin jest do stworzenia filtr, który zatrzyma automatycznie odtwarzające się filmiki (ani tym bardziej AdBlock/ABP - możliwości użycia spinnetów są tam ograniczone). Zazwyczaj kod odtwarzacza wymaga analizy czy da radę zatrzymać autoodtwarzanie np. skryptlet `set-constant`, `abort-on-property-read`, `remove-attr` lub `json-prune`. 
 
-Z nowym stabilnym uBlock Origin 1.61.0+ można próbować blokady multimediów ustawionej na około 931 MiB (1000000 KiB): https://github.com/gorhill/uBlock/wiki/Per-site-switches#no-autoplay (możliwy efekt uboczny ze słyszeniem do 2 sekund początku nagrania, gdy problemu nie udało się wyeliminować).
+Z nowym stabilnym uBlock Origin 1.61.0+ można próbować blokady multimediów ustawionej np. na około 931 MiB (1000000 KiB): https://github.com/gorhill/uBlock/wiki/Per-site-switches#no-autoplay.
 
 Przykłady jak tworzyć i działają skryptlety:
 
@@ -16,7 +16,7 @@ Są co prawda zarówno w Firefoksie, jak i niektórych Chromium ustawienia, któ
 * nie działają wszędzie,
 * czasami potrafią w ogóle zepsuć odtwarzanie filmików.
 
-Jednakże na szczęście są od tego osobne rozszerzenia:
+Kiedyś były rozszerzenia (teraz trudno polecić jakieś):
 
 * W przypadku Firefoksa:
 
@@ -26,9 +26,9 @@ Jednakże na szczęście są od tego osobne rozszerzenia:
 
   - Niektórzy próbują portować AutoPlayStopper wydawany dla Chromium np. „Halt VideoAutoplay” z 2019.
 
-* W przypadku Chrome i Chromium (np. Vivaldiego, Edge, Opery 76+<sup>[[2]](#info-2)</sup>, Brave) jest [AutoplayStopper](https://chrome.google.com/webstore/detail/autoplaystopper/ejddcgojdblidajhngkogefpkknnebdh) (MV2, twórca nie planuje za bardzo migracji do MV3).
+* W przypadku Chrome/Chromium (np. Vivaldiego, Edge, Opery 76+<sup>[[2]](#info-2)</sup>, Brave) było [AutoplayStopper](https://chrome.google.com/webstore/detail/autoplaystopper/ejddcgojdblidajhngkogefpkknnebdh) (MV2, twórca nie planuje za bardzo migracji do MV3).
 
-  - Fani starszej Opery 15 – 76.0.3995.0<sup>[[3]](#info-3)</sup> na Chromium/Blink (nie Presto) będą musieli skorzystać z rozszerzenia [Extension source viewer](https://addons.opera.com/pl/extensions/details/extension-source-viewer/), by zainstalować [AutoplayStopper](https://chrome.google.com/webstore/detail/autoplaystopper/ejddcgojdblidajhngkogefpkknnebdh) z _Chrome Web Store_, muszą też niestety ręcznie sprawdzać czy jest aktualizacja dodatku (CRX Viewer nie zapewnia automatycznej aktualizacji) - nowsza Opera (76+) zniosła restrykcję instalacji taką metodą.
+  - Fani starszej Opery 15 – 76.0.3995.0<sup>[[3]](#info-3)</sup> na Chromium/Blink (nie Presto) musieli korzystać z rozszerzenia [Extension source viewer](https://addons.opera.com/pl/extensions/details/extension-source-viewer/), by zainstalować [AutoplayStopper](https://chrome.google.com/webstore/detail/autoplaystopper/ejddcgojdblidajhngkogefpkknnebdh) z _Chrome Web Store_, musieli też niestety ręcznie sprawdzać czy jest aktualizacja dodatku (CRX Viewer nie zapewnia automatycznej aktualizacji) - nowsza Opera (76+) zniosła restrykcję instalacji taką metodą.
 
 Natomiast jeżeli macie AdGuarda, to również możecie skorzystać z tych rozszerzeń lub zgłosić sprawę formularzem do ich zespołu https://agrd.io/report (zgłoszenie powinno zapisać się w repozytorium https://github.com/AdguardTeam/AdguardFilters/issues) - wtedy ekipa AdGuard rozważy czy naprawiać problem z autoodtwarzaniem (przy braku innych ważniejszych zgłoszeń) lub czy da się bez szkody dla witryny (nienadające się do stosowania globalnie).
 
