@@ -16,7 +16,7 @@ Są co prawda zarówno w Firefoksie, jak i niektórych Chromium ustawienia, któ
 * nie działają wszędzie,
 * czasami potrafią w ogóle zepsuć odtwarzanie filmików.
 
-Kiedyś były rozszerzenia (teraz trudno polecić jakieś):
+<details> <summary> Kiedyś były rozszerzenia (teraz trudno polecić jakieś): </summary>
 
 * W przypadku Firefoksa:
 
@@ -29,6 +29,8 @@ Kiedyś były rozszerzenia (teraz trudno polecić jakieś):
 * W przypadku Chrome/Chromium (np. Vivaldiego, Edge, Opery 76+<sup>[[2]](#info-2)</sup>, Brave) było [AutoplayStopper](https://chrome.google.com/webstore/detail/autoplaystopper/ejddcgojdblidajhngkogefpkknnebdh) (MV2, twórca nie planuje za bardzo migracji do MV3).
 
   - Fani starszej Opery 15 – 76.0.3995.0<sup>[[3]](#info-3)</sup> na Chromium/Blink (nie Presto) musieli korzystać z rozszerzenia [Extension source viewer](https://addons.opera.com/pl/extensions/details/extension-source-viewer/), by zainstalować [AutoplayStopper](https://chrome.google.com/webstore/detail/autoplaystopper/ejddcgojdblidajhngkogefpkknnebdh) z _Chrome Web Store_, musieli też niestety ręcznie sprawdzać czy jest aktualizacja dodatku (CRX Viewer nie zapewnia automatycznej aktualizacji) - nowsza Opera (76+) zniosła restrykcję instalacji taką metodą.
+
+</details>
 
 Natomiast jeżeli macie AdGuarda, to również możecie skorzystać z tych rozszerzeń lub zgłosić sprawę formularzem do ich zespołu https://agrd.io/report (zgłoszenie powinno zapisać się w repozytorium https://github.com/AdguardTeam/AdguardFilters/issues) - wtedy ekipa AdGuard rozważy czy naprawiać problem z autoodtwarzaniem (przy braku innych ważniejszych zgłoszeń) lub czy da się bez szkody dla witryny (nienadające się do stosowania globalnie).
 
