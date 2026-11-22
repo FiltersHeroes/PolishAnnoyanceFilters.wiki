@@ -28,7 +28,7 @@ Są co prawda zarówno w Firefoksie, jak i niektórych Chromium ustawienia, któ
 
 * W przypadku Chrome/Chromium (np. Vivaldiego, Edge, Opery 76+<sup>[[2]](#info-2)</sup>, Brave) było [AutoplayStopper](https://chrome.google.com/webstore/detail/autoplaystopper/ejddcgojdblidajhngkogefpkknnebdh) (MV2, twórca nie planuje za bardzo migracji do MV3).
 
-  - Fani starszej Opery 15 – 76.0.3995.0<sup>[[3]](#info-3)</sup> na Chromium/Blink (nie Presto) musieli korzystać z rozszerzenia [Extension source viewer](https://addons.opera.com/pl/extensions/details/extension-source-viewer/), by zainstalować [AutoplayStopper](https://chrome.google.com/webstore/detail/autoplaystopper/ejddcgojdblidajhngkogefpkknnebdh) z _Chrome Web Store_, musieli też niestety ręcznie sprawdzać czy jest aktualizacja dodatku (CRX Viewer nie zapewnia automatycznej aktualizacji) - nowsza Opera (76+) zniosła restrykcję instalacji taką metodą.
+  - Fani starszej Opery 15 – 76.0.3995.0<sup>[[3]](#info-3)</sup> na Chromium/Blink (nie Presto) musieli korzystać np. z rozszerzenia [Extension source viewer](https://addons.opera.com/pl/extensions/details/extension-source-viewer/), by zainstalować [AutoplayStopper](https://chrome.google.com/webstore/detail/autoplaystopper/ejddcgojdblidajhngkogefpkknnebdh) z _Chrome Web Store_, musieli też niestety ręcznie sprawdzać czy jest aktualizacja dodatku (CRX Viewer nie zapewnia automatycznej aktualizacji) - nowsza Opera (76+) zniosła restrykcję instalacji taką metodą.
 
 </details>
 
