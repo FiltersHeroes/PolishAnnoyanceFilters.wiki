@@ -10,7 +10,7 @@ Przykłady jak tworzyć i działają skryptlety:
 >
 > * [AdguardTeam/Scriptlets/.../#json-prune](https://github.com/AdguardTeam/Scriptlets/blob/master/wiki/about-scriptlets.md#json-prune), [gorhill/uBlock/wiki/Resources-Library#json-prunejs-](https://github.com/gorhill/uBlock/wiki/Resources-Library#json-prunejs-)
 >
-> * [https://help.adblockplus.org/hc/en-us/articles/1500002338501](https://help.adblockplus.org/hc/en-us/articles/1500002338501 "dawne: https://help.eyeo.com/adblockplus/snippet-filters-tutorial")
+> * [https://help.adblockplus.org/adblock-plus-help-center/snippet-filters-tutorial](https://help.adblockplus.org/adblock-plus-help-center/snippet-filters-tutorial "dawne: &#10;&#10;https://help.eyeo.com/adblockplus/snippet-filters-tutorial, &#10;https://help.adblockplus.org/hc/en-us/articles/1500002338501")
 
 Są co prawda zarówno w Firefoksie, jak i niektórych Chromium ustawienia, które pozwalają pozbyć się tego problemu, ale nie zawsze są skuteczne np.: 
 * nie działają wszędzie,
