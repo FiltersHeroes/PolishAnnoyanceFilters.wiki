@@ -37,7 +37,7 @@ Gotowe.
 
 ---
 
-# ![AdGuard][AdGuard] AdGuard
+# <img src="https://cdn.adguardcdn.com/website/adguard.com/media-kits/logos/logo_adguard_shield.png?nc=1" width="32" height="32"> AdGuard
 
 <ul><dl>
   <dt>Dodatki MV2, Aplikacje</dt>
@@ -70,6 +70,5 @@ Ponieważ tracza Brave i Waterfox wciąż nie wspierają instrukcji `!#include` 
 
 [uBO]: https://github.com/gorhill/uBlock/raw/master/src/img/icon_32.png
 [uBO-16]: https://github.com/gorhill/uBlock/raw/master/src/img/icon_16.png
-[AdGuard]: https://avatars.githubusercontent.com/u/8361145?s=26
 [Brave]: https://cdnjs.cloudflare.com/ajax/libs/browser-logos/73.0.0/brave/brave_32x32.png "Brave"
 [Waterfox]: https://raw.githubusercontent.com/BrowserWorks/waterfox/refs/heads/current/waterfox/browser/components/blocker/content/waterfoxShield.svg "Waterfox"
